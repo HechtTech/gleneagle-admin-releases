@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-09.3",
-  "dmgUrl": "https://github.com/HechtTech/gleneagle-admin-releases/releases/download/v2026-11-09.3/GleneagleAdmin-2026-11-09.3.dmg",
-  "notes": "Reports: a new This month button (the 1st of the month to today), placed first. Dashboard: editing the Interest Summary month box no longer shows a false red error banner; Export is disabled until the month is complete."
+  "version": "2026-12-11.1",
+  "dmgUrl": "https://github.com/HechtTech/gleneagle-admin-releases/releases/download/v2026-12-11.1/GleneagleAdmin-2026-12-11.1.dmg",
+  "notes": "Unit Certificates: the last sentence now reads \"These Units are entered in the Register of Unit Holders as at\" followed by the date. Certificates already generated are unchanged."
 }
